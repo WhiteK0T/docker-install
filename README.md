@@ -38,4 +38,3 @@ sudo ./docker-install.sh
 
 ## 📜 Лицензия
 MIT License
-```
